@@ -11,8 +11,6 @@ Terima kasih telah membantu menyempurnakan dokumentasi kebutuhan BHT-Nexus. Repo
 | `srs-guide.md` | Panduan isi untuk setiap bagian SRS. |
 | `prompt-srs-guide.md` | Format penulisan setiap kebutuhan agar dapat diuji. |
 | `eyd.md` | Acuan ejaan dan penulisan bahasa Indonesia. |
-| `2026-07-12_bht_nexus_team_building_guide.md` | Panduan awal mengenai konteks produk dan arah teknis tim. |
-| `2026-07-18_bht_nexus_final_stack_srs_revision_and_whatsapp_tldr(1).md` | Catatan penilaian stack dan kebutuhan revisi SRS pada 18 Juli 2026. |
 
 ## Sebelum mengusulkan perubahan
 

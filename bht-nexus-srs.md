@@ -119,7 +119,7 @@ Dokumen *Software Requirements Specification* (SRS) ini disusun dengan mengacu p
 
 **[5]** Badan Pengembangan dan Pembinaan Bahasa. *Kamus Besar Bahasa Indonesia (KBBI) Daring*. Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi, Republik Indonesia.
 
-**[6]** Tim Dashboard Automation Specialist CoE BHT. [*BHT-Nexus Final Stack, SRS Revision, and WhatsApp TL;DR*](<2026-07-18_bht_nexus_final_stack_srs_revision_and_whatsapp_tldr(1).md>). 18 Juli 2026.
+**[6]** Tim Dashboard Automation Specialist CoE BHT. *BHT-Nexus Final Stack dan Revisi SRS*. Catatan internal tim, 18 Juli 2026.
 
 **[7]** Tim Dashboard Automation Specialist CoE BHT. [*BHT-Nexus API*](https://github.com/TelU-CoE-BHT-Command-Center-Internship/bht-nexus-api). Fondasi implementasi NestJS dan dokumentasi teknis pada organisasi GitHub proyek.
 
