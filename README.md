@@ -8,7 +8,7 @@ Repository ini menyimpan dokumen kebutuhan resmi BHT-Nexus, yaitu sistem yang di
 - [PDF SRS BHT-Nexus v1.2.1](output/pdf/bht-nexus-srs-v1.2.1.pdf) — versi siap baca dan siap dibagikan.
 - [Panduan kontribusi](CONTRIBUTING.md) — cara mengusulkan perubahan tanpa menimpa pekerjaan tim.
 
-Status versi 1.2.1 adalah **menunggu review dan persetujuan tim**. Versi ini mempertahankan isi kebutuhan yang telah direview, kemudian menyesuaikan susunan dokumen dan cover berdasarkan masukan supervisor serta template SRS yang disepakati tim.
+Versi 1.2.1 adalah spesifikasi pada Juli 2026. Aplikasi telah berubah sejak saat itu dan dokumen ini tidak diperbarui mengikuti kodenya; misalnya pencarian vektor tidak lagi menjadi bagian dari sistem. Kondisi aplikasi saat ini ada di repositori kode dan dokumentasinya.
 
 ## Isi SRS
 
@@ -37,11 +37,11 @@ Hasil scraper, impor, ekstraksi dokumen, maupun proses otomatis lainnya tidak bo
 
 ## Repository terkait
 
-- [BHT-Nexus API](https://github.com/TelU-CoE-BHT-Command-Center-Internship/bht-nexus-api)
-- [POC scraper Google Scholar dan SINTA](https://github.com/TelU-CoE-BHT-Command-Center-Internship/scrapper-google-scholar-sinta)
-- [POC RAG Document](https://github.com/TelU-CoE-BHT-Command-Center-Internship/rag-document)
-
-POC (*proof of concept*, yaitu percobaan untuk membuktikan kemampuan dasar) digunakan sebagai referensi awal dan tidak otomatis dianggap siap produksi.
+- [bht-nexus-server](https://github.com/TelU-CoE-BHT-Command-Center-Internship/bht-nexus-server): backend
+- [bht-nexus-web](https://github.com/TelU-CoE-BHT-Command-Center-Internship/bht-nexus-web): antarmuka web
+- [bht-nexus-worker](https://github.com/TelU-CoE-BHT-Command-Center-Internship/bht-nexus-worker): worker RAG dan scraper
+- [bht-nexus-deployment](https://github.com/TelU-CoE-BHT-Command-Center-Internship/bht-nexus-deployment): deployment lokal dengan Podman
+- [bht-nexus-docs](https://github.com/TelU-CoE-BHT-Command-Center-Internship/bht-nexus-docs): dokumentasi
 
 ## Memberikan masukan
 
